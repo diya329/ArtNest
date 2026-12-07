@@ -1,0 +1,614 @@
+{
+  "profiles": [
+    {
+      "id": "parent-maya",
+      "fullName": "Maya Lin",
+      "email": "maya.lin@example.com",
+      "passwordHash": null,
+      "role": "parent",
+      "status": "active",
+      "avatarUrl": "lavender",
+      "bio": "Mom of two curious sketchers. Weekend watercolor explorer and homeschool art club organizer.",
+      "shareDisplayPreference": "pseudonym_only",
+      "consentAcceptedAt": "2026-10-23T14:07:37.865Z",
+      "createdAt": "2026-10-23T14:07:37.865Z"
+    },
+    {
+      "id": "parent-daniel",
+      "fullName": "Daniel Park",
+      "email": "daniel.park@example.com",
+      "passwordHash": null,
+      "role": "parent",
+      "status": "active",
+      "avatarUrl": "mint",
+      "bio": "Dad cheering on cardboard engineering, origami cities, and messy kitchen table crafts.",
+      "shareDisplayPreference": "first_name_initial",
+      "consentAcceptedAt": "2026-10-30T14:07:37.865Z",
+      "createdAt": "2026-10-30T14:07:37.865Z"
+    },
+    {
+      "id": "parent-priya",
+      "fullName": "Priya Nair",
+      "email": "priya.nair@example.com",
+      "passwordHash": null,
+      "role": "parent",
+      "status": "active",
+      "avatarUrl": "peach",
+      "bio": "Encouraging slow screen-free afternoons with botanical sketching and clay sculptures.",
+      "shareDisplayPreference": "pseudonym_only",
+      "consentAcceptedAt": "2026-11-07T14:07:37.865Z",
+      "createdAt": "2026-11-07T14:07:37.865Z"
+    },
+    {
+      "id": "parent-elena",
+      "fullName": "Elena Morales",
+      "email": "elena.morales@example.com",
+      "passwordHash": null,
+      "role": "parent",
+      "status": "active",
+      "avatarUrl": "sun",
+      "bio": "Bilingual parent sharing creative storytelling prompts and recycled craft ideas.",
+      "shareDisplayPreference": "pseudonym_only",
+      "consentAcceptedAt": "2026-11-15T14:07:37.865Z",
+      "createdAt": "2026-11-15T14:07:37.865Z"
+    },
+    {
+      "id": "admin-core",
+      "fullName": "ArtNest Safety Steward",
+      "email": "admin@artnest.community",
+      "passwordHash": null,
+      "role": "admin",
+      "status": "active",
+      "avatarUrl": "plum",
+      "bio": "Community safety moderator and artwork curator.",
+      "shareDisplayPreference": "pseudonym_only",
+      "consentAcceptedAt": "2026-10-08T14:07:37.865Z",
+      "createdAt": "2026-10-08T14:07:37.865Z"
+    }
+  ],
+  "children": [
+    {
+      "id": "child-1",
+      "parentId": "parent-maya",
+      "displayName": "SunnyBrush",
+      "ageGroup": "Ages 7-9",
+      "interests": "Watercolors, butterflies, botanical gardens",
+      "isPrivate": true,
+      "createdAt": "2026-10-24T14:07:37.865Z"
+    },
+    {
+      "id": "child-2",
+      "parentId": "parent-maya",
+      "displayName": "DinoSketcher",
+      "ageGroup": "Ages 4-6",
+      "interests": "Oil pastels, dinosaurs, outer space",
+      "isPrivate": true,
+      "createdAt": "2026-10-28T14:07:37.865Z"
+    },
+    {
+      "id": "child-3",
+      "parentId": "parent-daniel",
+      "displayName": "PaperFox",
+      "ageGroup": "Ages 7-9",
+      "interests": "Origami, cut-paper towns, tiny architecture",
+      "isPrivate": true,
+      "createdAt": "2026-10-31T14:07:37.865Z"
+    },
+    {
+      "id": "child-4",
+      "parentId": "parent-priya",
+      "displayName": "CoralPainter",
+      "ageGroup": "Ages 10-12",
+      "interests": "Acrylic ocean life, sea turtles, coral color palettes",
+      "isPrivate": true,
+      "createdAt": "2026-11-08T14:07:37.865Z"
+    },
+    {
+      "id": "child-5",
+      "parentId": "parent-priya",
+      "displayName": "ClayOwl",
+      "ageGroup": "Ages 7-9",
+      "interests": "Air-dry clay birds, woodland animals, glazing",
+      "isPrivate": true,
+      "createdAt": "2026-11-12T14:07:37.865Z"
+    },
+    {
+      "id": "child-6",
+      "parentId": "parent-elena",
+      "displayName": "StarlightInk",
+      "ageGroup": "Ages 10-12",
+      "interests": "Digital tablet illustration, galaxies, storybook covers",
+      "isPrivate": true,
+      "createdAt": "2026-11-16T14:07:37.865Z"
+    }
+  ],
+  "artworks": [
+    {
+      "id": "art-1",
+      "parentId": "parent-maya",
+      "childId": "child-1",
+      "title": "Meadow of Lavender Butterflies",
+      "description": "Painted on textured cotton paper after spotting swallowtails in our backyard herb garden. Used wet-on-wet washes for the petals.",
+      "category": "Painting",
+      "inspiration": "Morning butterfly walk in the neighborhood park",
+      "imageUrl": "/src/assets/images/art_watercolor_garden_1796652061704.jpg",
+      "status": "approved",
+      "moderationReason": "Verified safe and original family watercolor.",
+      "isSample": true,
+      "createdAt": "2026-11-25T14:07:37.865Z",
+      "updatedAt": "2026-11-26T14:07:37.865Z"
+    },
+    {
+      "id": "art-2",
+      "parentId": "parent-maya",
+      "childId": "child-2",
+      "title": "Starry Night Dinosaur Explorer",
+      "description": "A friendly green dinosaur gazing up at swirling pastel planets and a bright crescent moon, drawn with thick waxy oil pastels.",
+      "category": "Drawing",
+      "inspiration": "Library bedtime book about constellations and fossils",
+      "imageUrl": "/src/assets/images/art_crayon_dinosaur_1796652061378.jpg",
+      "status": "approved",
+      "moderationReason": "Approved for public gallery.",
+      "isSample": true,
+      "createdAt": "2026-11-27T14:07:37.865Z",
+      "updatedAt": "2026-11-28T14:07:37.865Z"
+    },
+    {
+      "id": "art-3",
+      "parentId": "parent-daniel",
+      "childId": "child-3",
+      "title": "Sunny Pastel Paper Village",
+      "description": "Cut and layered colored cardstock cottages, patterned roofs, and folded origami birds flying beneath a cheerful paper sun.",
+      "category": "Paper Art",
+      "inspiration": "Rainy Sunday afternoon scrap-paper challenge",
+      "imageUrl": "/src/assets/images/art_paper_collage_town_1796652061383.jpg",
+      "status": "approved",
+      "moderationReason": "Approved for public gallery.",
+      "isSample": true,
+      "createdAt": "2026-11-29T14:07:37.865Z",
+      "updatedAt": "2026-11-29T14:07:37.865Z"
+    },
+    {
+      "id": "art-4",
+      "parentId": "parent-priya",
+      "childId": "child-4",
+      "title": "Coral Reef Sea Turtle Parade",
+      "description": "Thick acrylic brushstrokes swirling turquoise waves around four sea turtles and brightly textured coral sponges.",
+      "category": "Painting",
+      "inspiration": "Aquarium visit and marine biology picture book",
+      "imageUrl": "/src/assets/images/art_acrylic_ocean_1796652061904.jpg",
+      "status": "approved",
+      "moderationReason": "Approved for public gallery.",
+      "isSample": true,
+      "createdAt": "2026-11-30T14:07:37.865Z",
+      "updatedAt": "2026-12-01T14:07:37.865Z"
+    },
+    {
+      "id": "art-5",
+      "parentId": "parent-priya",
+      "childId": "child-5",
+      "title": "Lavender Woodland Clay Owl",
+      "description": "Hand-sculpted from air-dry clay using a wooden toothpick for feather textures, then painted in soft lavender, peach, and yellow.",
+      "category": "Craft",
+      "inspiration": "Autumn owl spotting trail",
+      "imageUrl": "/src/assets/images/art_clay_craft_owl_1796652063085.jpg",
+      "status": "approved",
+      "moderationReason": "Approved for public gallery.",
+      "isSample": true,
+      "createdAt": "2026-12-01T14:07:37.865Z",
+      "updatedAt": "2026-12-02T14:07:37.865Z"
+    },
+    {
+      "id": "art-6",
+      "parentId": "parent-elena",
+      "childId": "child-6",
+      "title": "Orbiting Lanterns Digital Sketch",
+      "description": "Created on a drawing tablet using soft pastel brush layers, glowing geometric moons, and floating paper lanterns.",
+      "category": "Digital Art",
+      "inspiration": "Lantern festival lights and astronomy club",
+      "imageUrl": "",
+      "visualPreset": "digital-galaxy",
+      "status": "approved",
+      "moderationReason": "Approved for public gallery.",
+      "isSample": true,
+      "createdAt": "2026-12-02T14:07:37.865Z",
+      "updatedAt": "2026-12-02T14:07:37.865Z"
+    },
+    {
+      "id": "art-7",
+      "parentId": "parent-daniel",
+      "childId": "child-3",
+      "title": "Three Mint Origami Cranes",
+      "description": "Folded from hand-patterned square papers and arranged over a pastel horizon line to celebrate patience and symmetry.",
+      "category": "Paper Art",
+      "inspiration": "Learning traditional paper folding together",
+      "imageUrl": "",
+      "visualPreset": "origami-cranes",
+      "status": "approved",
+      "moderationReason": "Approved for public gallery.",
+      "isSample": true,
+      "createdAt": "2026-12-03T14:07:37.865Z",
+      "updatedAt": "2026-12-03T14:07:37.865Z"
+    },
+    {
+      "id": "art-8",
+      "parentId": "parent-maya",
+      "childId": "child-1",
+      "title": "Pressed Petal Herb Sketchbook",
+      "description": "Colored pencil botanical studies of rosemary, chamomile, and lavender sprigs collected on a weekend walk.",
+      "category": "Drawing",
+      "inspiration": "Nature journaling prompt",
+      "imageUrl": "",
+      "visualPreset": "pastel-botanical",
+      "status": "approved",
+      "moderationReason": "Approved for public gallery.",
+      "isSample": true,
+      "createdAt": "2026-12-04T14:07:37.865Z",
+      "updatedAt": "2026-12-04T14:07:37.865Z"
+    },
+    {
+      "id": "art-9",
+      "parentId": "parent-elena",
+      "childId": "child-6",
+      "title": "Cardboard Rocket Launchpad",
+      "description": "Mixed-media recycled cardboard rocket collage with metallic foil fins and tempera clouds.",
+      "category": "Other",
+      "inspiration": "Recycled materials space week project",
+      "imageUrl": "",
+      "visualPreset": "tempera-rocket",
+      "status": "approved",
+      "moderationReason": "Approved for public gallery.",
+      "isSample": true,
+      "createdAt": "2026-12-05T14:07:37.865Z",
+      "updatedAt": "2026-12-05T14:07:37.865Z"
+    },
+    {
+      "id": "art-10",
+      "parentId": "parent-daniel",
+      "childId": "child-3",
+      "title": "Mosaic Garden Stepping Tile",
+      "description": "Colorful geometric paper-tile mosaic inspired by conservatory glasshouses. Currently awaiting moderator review.",
+      "category": "Craft",
+      "inspiration": "Botanic conservatory tile patterns",
+      "imageUrl": "",
+      "visualPreset": "mosaic-garden",
+      "status": "pending",
+      "moderationReason": "",
+      "isSample": true,
+      "createdAt": "2026-12-06T14:07:37.865Z",
+      "updatedAt": "2026-12-06T14:07:37.865Z"
+    }
+  ],
+  "artworkLikes": [
+    {
+      "id": "like-1",
+      "artworkId": "art-1",
+      "parentId": "parent-daniel",
+      "createdAt": "2026-11-27T14:07:37.865Z"
+    },
+    {
+      "id": "like-2",
+      "artworkId": "art-1",
+      "parentId": "parent-priya",
+      "createdAt": "2026-11-28T14:07:37.865Z"
+    },
+    {
+      "id": "like-3",
+      "artworkId": "art-1",
+      "parentId": "parent-elena",
+      "createdAt": "2026-11-29T14:07:37.865Z"
+    },
+    {
+      "id": "like-4",
+      "artworkId": "art-2",
+      "parentId": "parent-daniel",
+      "createdAt": "2026-11-28T14:07:37.865Z"
+    },
+    {
+      "id": "like-5",
+      "artworkId": "art-2",
+      "parentId": "parent-elena",
+      "createdAt": "2026-11-29T14:07:37.865Z"
+    },
+    {
+      "id": "like-6",
+      "artworkId": "art-3",
+      "parentId": "parent-maya",
+      "createdAt": "2026-11-30T14:07:37.865Z"
+    },
+    {
+      "id": "like-7",
+      "artworkId": "art-3",
+      "parentId": "parent-priya",
+      "createdAt": "2026-12-01T14:07:37.865Z"
+    },
+    {
+      "id": "like-8",
+      "artworkId": "art-4",
+      "parentId": "parent-maya",
+      "createdAt": "2026-12-01T14:07:37.865Z"
+    },
+    {
+      "id": "like-9",
+      "artworkId": "art-4",
+      "parentId": "parent-daniel",
+      "createdAt": "2026-12-02T14:07:37.865Z"
+    },
+    {
+      "id": "like-10",
+      "artworkId": "art-4",
+      "parentId": "parent-elena",
+      "createdAt": "2026-12-02T14:07:37.865Z"
+    },
+    {
+      "id": "like-11",
+      "artworkId": "art-5",
+      "parentId": "parent-maya",
+      "createdAt": "2026-12-03T14:07:37.865Z"
+    },
+    {
+      "id": "like-12",
+      "artworkId": "art-6",
+      "parentId": "parent-priya",
+      "createdAt": "2026-12-04T14:07:37.865Z"
+    }
+  ],
+  "artworkComments": [
+    {
+      "id": "ac-1",
+      "artworkId": "art-1",
+      "parentId": "parent-daniel",
+      "comment": "The soft lavender and mint washes feel so airy! SunnyBrush has wonderful color harmony.",
+      "status": "visible",
+      "createdAt": "2026-11-28T14:07:37.865Z"
+    },
+    {
+      "id": "ac-2",
+      "artworkId": "art-1",
+      "parentId": "parent-priya",
+      "comment": "Love the delicate butterfly wing details. Wet-on-wet watercolors take real patience!",
+      "status": "visible",
+      "createdAt": "2026-11-29T14:07:37.865Z"
+    },
+    {
+      "id": "ac-3",
+      "artworkId": "art-2",
+      "parentId": "parent-elena",
+      "comment": "That swirling crescent moon sky is pure magic. Great texture with the oil pastels!",
+      "status": "visible",
+      "createdAt": "2026-11-29T14:07:37.865Z"
+    },
+    {
+      "id": "ac-4",
+      "artworkId": "art-3",
+      "parentId": "parent-maya",
+      "comment": "The folded origami birds flying over the houses add such joyful depth.",
+      "status": "visible",
+      "createdAt": "2026-11-30T14:07:37.865Z"
+    },
+    {
+      "id": "ac-5",
+      "artworkId": "art-4",
+      "parentId": "parent-maya",
+      "comment": "Those textured coral reefs and smiling sea turtles made our whole family smile!",
+      "status": "visible",
+      "createdAt": "2026-12-02T14:07:37.865Z"
+    },
+    {
+      "id": "ac-6",
+      "artworkId": "art-5",
+      "parentId": "parent-elena",
+      "comment": "The scalloped feather carvings and pastel glazing look museum-ready!",
+      "status": "visible",
+      "createdAt": "2026-12-03T14:07:37.865Z"
+    }
+  ],
+  "discussions": [
+    {
+      "id": "disc-1",
+      "parentId": "parent-maya",
+      "title": "Setting up a low-stress Sunday watercolor corner at the kitchen table",
+      "content": "We started keeping a small wooden caddy with 6 pan watercolors, two wide brushes, and pre-taped cotton postcards ready on Sundays. Having everything reachable in two minutes doubled how often our kids sit down to paint without screen prompts.",
+      "category": "Art Activities",
+      "status": "visible",
+      "isSample": true,
+      "createdAt": "2026-11-28T14:07:37.866Z"
+    },
+    {
+      "id": "disc-2",
+      "parentId": "parent-daniel",
+      "title": "How do you praise children’s drawings without saying \"good job\"?",
+      "content": "I noticed my 7-year-old opened up much more when I ask specific observation questions like \"What made you choose mint green for the roof?\" instead of generic praise. Curious what phrases other parents love using!",
+      "category": "Parenting Tips",
+      "status": "visible",
+      "isSample": true,
+      "createdAt": "2026-11-30T14:07:37.866Z"
+    },
+    {
+      "id": "disc-3",
+      "parentId": "parent-priya",
+      "title": "Air-dry clay vs. salt dough for 7-to-9-year-old animal sculptures",
+      "content": "After trying both this month, light air-dry clay held fine feather details far better without cracking while drying. Sealing with matte mod-podge kept the pastel acrylics crisp!",
+      "category": "DIY Crafts",
+      "status": "visible",
+      "isSample": true,
+      "createdAt": "2026-12-02T14:07:37.866Z"
+    },
+    {
+      "id": "disc-4",
+      "parentId": "parent-elena",
+      "title": "Helping perfectionist tweens feel safe making \"messy\" sketchbook pages",
+      "content": "Our 11-year-old used to tear out pages if a line looked crooked. Doing 5-minute blind contour warm-ups together as a family helped break the fear of blank pages.",
+      "category": "Creative Learning",
+      "status": "visible",
+      "isSample": true,
+      "createdAt": "2026-12-04T14:07:37.866Z"
+    },
+    {
+      "id": "disc-5",
+      "parentId": "parent-maya",
+      "title": "Organizing a collaborative classroom collage wall for spring open house",
+      "content": "Our parent volunteer group collected cereal boxes and magazine swatches so every student could contribute one paper-cut house to a shared neighborhood mural.",
+      "category": "School Activities",
+      "status": "visible",
+      "isSample": true,
+      "createdAt": "2026-12-05T14:07:37.866Z"
+    },
+    {
+      "id": "disc-6",
+      "parentId": "parent-daniel",
+      "title": "Archiving paper artwork without filling three closets",
+      "content": "Scanning or photographing each piece for ArtNest while keeping one physical portfolio folder per school year has kept both kids proud and our shelves calm.",
+      "category": "Parenting Experiences",
+      "status": "visible",
+      "isSample": true,
+      "createdAt": "2026-12-06T14:07:37.866Z"
+    }
+  ],
+  "discussionLikes": [
+    {
+      "id": "dl-1",
+      "discussionId": "disc-1",
+      "parentId": "parent-daniel",
+      "createdAt": "2026-11-29T14:07:37.866Z"
+    },
+    {
+      "id": "dl-2",
+      "discussionId": "disc-1",
+      "parentId": "parent-priya",
+      "createdAt": "2026-11-30T14:07:37.866Z"
+    },
+    {
+      "id": "dl-3",
+      "discussionId": "disc-2",
+      "parentId": "parent-maya",
+      "createdAt": "2026-12-01T14:07:37.866Z"
+    },
+    {
+      "id": "dl-4",
+      "discussionId": "disc-2",
+      "parentId": "parent-elena",
+      "createdAt": "2026-12-01T14:07:37.866Z"
+    },
+    {
+      "id": "dl-5",
+      "discussionId": "disc-2",
+      "parentId": "parent-priya",
+      "createdAt": "2026-12-02T14:07:37.866Z"
+    },
+    {
+      "id": "dl-6",
+      "discussionId": "disc-4",
+      "parentId": "parent-maya",
+      "createdAt": "2026-12-05T14:07:37.866Z"
+    }
+  ],
+  "discussionComments": [
+    {
+      "id": "dc-1",
+      "discussionId": "disc-1",
+      "parentId": "parent-priya",
+      "comment": "Pre-taping watercolor paper edges onto a sturdy clipboard is our favorite trick too!",
+      "status": "visible",
+      "createdAt": "2026-11-29T14:07:37.866Z"
+    },
+    {
+      "id": "dc-2",
+      "discussionId": "disc-2",
+      "parentId": "parent-maya",
+      "comment": "I love asking \"Tell me the story behind this corner!\"—it sparks ten minutes of storytelling.",
+      "status": "visible",
+      "createdAt": "2026-12-01T14:07:37.866Z"
+    },
+    {
+      "id": "dc-3",
+      "discussionId": "disc-2",
+      "parentId": "parent-elena",
+      "comment": "Observing effort and color choices really helps kids trust their own artistic instincts.",
+      "status": "visible",
+      "createdAt": "2026-12-02T14:07:37.866Z"
+    },
+    {
+      "id": "dc-4",
+      "discussionId": "disc-3",
+      "parentId": "parent-daniel",
+      "comment": "Thank you for comparing both! Going to grab a tub of light air-dry clay for weekend owl crafts.",
+      "status": "visible",
+      "createdAt": "2026-12-03T14:07:37.866Z"
+    },
+    {
+      "id": "dc-5",
+      "discussionId": "disc-4",
+      "parentId": "parent-maya",
+      "comment": "Blind contour portraits always make everyone laugh and relax right away.",
+      "status": "visible",
+      "createdAt": "2026-12-05T14:07:37.866Z"
+    },
+    {
+      "id": "dc-6",
+      "discussionId": "disc-6",
+      "parentId": "parent-elena",
+      "comment": "Adding the inspiration notes alongside each photo makes such a meaningful digital keepsake.",
+      "status": "visible",
+      "createdAt": "2026-12-06T14:07:37.866Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep-1",
+      "reporterId": "parent-priya",
+      "contentType": "discussion_comment",
+      "contentId": "dc-4",
+      "reason": "Privacy check request",
+      "description": "Double-checking whether external store brand mentions fit community guidelines.",
+      "status": "open",
+      "resolutionNote": "",
+      "createdAt": "2026-12-06T14:07:37.866Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "userId": "parent-maya",
+      "title": "Artwork Approved",
+      "message": "\"Meadow of Lavender Butterflies\" by SunnyBrush is now live in the ArtNest Gallery.",
+      "isRead": false,
+      "createdAt": "2026-12-05T14:07:37.866Z"
+    },
+    {
+      "id": "notif-2",
+      "userId": "parent-maya",
+      "title": "New Comment",
+      "message": "Daniel Park left encouraging feedback on \"Meadow of Lavender Butterflies\".",
+      "isRead": false,
+      "createdAt": "2026-12-06T14:07:37.866Z"
+    },
+    {
+      "id": "notif-3",
+      "userId": "parent-daniel",
+      "title": "Moderation Pending",
+      "message": "\"Mosaic Garden Stepping Tile\" by PaperFox is in the review queue.",
+      "isRead": false,
+      "createdAt": "2026-12-06T14:07:37.866Z"
+    }
+  ],
+  "challenges": [
+    {
+      "id": "chal-1",
+      "title": "Winter Botanicals & Cozy Creatures",
+      "theme": "Paint, draw, or fold your favorite winter plant or woodland animal using soft pastel hues.",
+      "dueDate": "December 28, 2026",
+      "suggestedCategory": "Painting",
+      "participantsCount": 24
+    },
+    {
+      "id": "chal-2",
+      "title": "Recycled Cardboard Miniature Worlds",
+      "theme": "Turn shipping boxes, paper scraps, and bottle caps into tiny towns, ships, or habitats.",
+      "dueDate": "January 12, 2027",
+      "suggestedCategory": "Craft",
+      "participantsCount": 18
+    }
+  ],
+  "resetTokens": []
+}

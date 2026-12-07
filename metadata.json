@@ -1,0 +1,6 @@
+{
+  "name": "ArtNest",
+  "description": "ArtNest – Children Creative Art Showcase & Parent Community Portal. Every Little Artist Deserves to Shine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
